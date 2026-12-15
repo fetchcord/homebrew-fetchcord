@@ -1,26 +1,17 @@
 # Homebrew tap for FetchCord
 
-[FetchCord](https://github.com/fetchcord/FetchCord) displays your system
-information as Discord Rich Presence.
-
-## Install
+[FetchCord](https://github.com/fetchcord/FetchCord) shows your system
+information as Discord Rich Presence. This installs the Mac app:
 
 ```bash
-brew tap fetchcord/homebrew-fetchcord
-brew install fetchcord
+brew install --cask fetchcord/fetchcord/fetchcord
 ```
 
-This installs `fetchcord` and its dependencies (`python@3.12`, `fastfetch`).
+It is not signed with an Apple developer certificate. The first time you open
+it, allow it under **System Settings > Privacy & Security**.
 
-## Keep it up to date
+FetchCord updates itself. A job in this repository keeps the cask at the
+latest release for new installs.
 
-`brew upgrade fetchcord` pulls the latest release. The formula is also updated
-automatically: a scheduled workflow in this repo watches
-[fetchcord/FetchCord](https://github.com/fetchcord/FetchCord) for new release
-tags and updates the formula's `url`/`sha256` on its own.
-
-## Development
-
-The formula lives in `Formula/fetchcord.rb`. Its updater is maintained in the
-main FetchCord repo (`scripts/update_formula.py`) and is pulled by
-`.github/workflows/update-formula.yml` here.
+**Coming from FetchCord 2 (the Python version)?** Remove it first with
+`brew uninstall --formula fetchcord`.
