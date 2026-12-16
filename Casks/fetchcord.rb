@@ -1,12 +1,12 @@
 cask "fetchcord" do
-  version "4.2.0"
+  version "4.2.1"
 
   on_arm do
-    sha256 "1168693726df4a4e90e84a9d51893a4fb37c42f11d52e51dade2b98764130ba8"
+    sha256 "454956cdd8c21b3715eb9af2468d7f525bf2904997ce3a86153d95c188113880"
     url "https://github.com/fetchcord/FetchCord/releases/download/v#{version}/fetchcord-v#{version}-aarch64-apple-darwin.dmg"
   end
   on_intel do
-    sha256 "8ac67c43ced58014d23a4c675fa0330cc5684fc152e9e3cdd723b0695c2971b4"
+    sha256 "fcde93c38e85c03113b2814dbfad430a08bcf52f7625395a022d94e8d4909bc6"
     url "https://github.com/fetchcord/FetchCord/releases/download/v#{version}/fetchcord-v#{version}-x86_64-apple-darwin.dmg"
   end
 
